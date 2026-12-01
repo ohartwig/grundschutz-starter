@@ -1,3 +1,9 @@
+## [0.2.107](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.106...v0.2.107) (2026-12-01)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-checks digest to c4bed91
+
 ## [0.2.106](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.105...v0.2.106) (2026-12-01)
 
 ### :repeat: Chores
