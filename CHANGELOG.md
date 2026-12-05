@@ -1,3 +1,9 @@
+## [0.2.113](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.112...v0.2.113) (2026-12-05)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-checks digest to 05423be
+
 ## [0.2.112](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.111...v0.2.112) (2026-12-05)
 
 ### :repeat: Chores
