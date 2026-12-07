@@ -69,7 +69,7 @@ pre-push:
           # per repository per week (Monday 00-05), so a franken-php/ci
           # release no longer opens a bump in every consumer (owner decision,
           # 2026-11-07, replacing the rolling `8.5` tag of the same day).
-          docker run --rm -v "$PWD:/app:ro" -w /app registry.ole-hartwig.eu/devops/images/franken-php/ci:3.3.66-8.5@sha256:4ed69f9eb5b4a13af4d8566ebfb3ae38fc1d2abf0fb903dd521c22057cb77d6d composer audit --no-dev --format=plain
+          docker run --rm -v "$PWD:/app:ro" -w /app registry.ole-hartwig.eu/devops/images/franken-php/ci:3.4.18-8.5@sha256:c3990aa8c2765bcec705005cf91c2ef22ccf11fb64719c91ee2836fcd1934f47 composer audit --no-dev --format=plain
         fi
     trivy-fs:
       # renovate: datasource=docker depName=registry.ole-hartwig.eu/devops/ci-mirrors/trivy
