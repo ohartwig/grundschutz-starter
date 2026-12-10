@@ -1,3 +1,9 @@
+## [0.2.128](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.127...v0.2.128) (2026-12-10)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-checks digest to 874be72
+
 ## [0.2.127](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.126...v0.2.127) (2026-12-10)
 
 ### :repeat: Chores
