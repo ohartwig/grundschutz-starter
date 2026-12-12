@@ -1,3 +1,9 @@
+## [0.2.134](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.133...v0.2.134) (2026-12-12)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-worksheets digest to 822ca5a
+
 ## [0.2.133](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.132...v0.2.133) (2026-12-12)
 
 ### :repeat: Chores
