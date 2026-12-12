@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 export const WORKSHEETS = {
   repository: "https://github.com/ohartwig/grundschutz-worksheets",
   // renovate: datasource=git-refs depName=ohartwig/grundschutz-worksheets packageName=https://github.com/ohartwig/grundschutz-worksheets branch=main
-  commit: "e6e62ee89bc7816c804ba8038722a308c03de8fe",
+  commit: "f35d253b63c51eb405364a5ed392de470f0e61f1",
 };
 
 export const CHECKS = {
