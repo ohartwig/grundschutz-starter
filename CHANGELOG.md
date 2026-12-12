@@ -1,3 +1,9 @@
+## [0.2.133](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.132...v0.2.133) (2026-12-12)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-checks digest to acd65ab
+
 ## [0.2.132](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.131...v0.2.132) (2026-12-12)
 
 ### :repeat: Chores
