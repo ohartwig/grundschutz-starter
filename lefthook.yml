@@ -39,7 +39,7 @@ pre-commit:
       glob: "*.{json,jsonc}"
       # Exact version: npx -y with a bare name runs whatever is newest.
       # renovate: datasource=npm depName=prettier
-      run: npx -y prettier@3.9.10 --check {staged_files}
+      run: npx -y prettier@3.10.2 --check {staged_files}
       stage_fixed: false
 
 commit-msg:
@@ -69,11 +69,11 @@ pre-push:
           # per repository per week (Monday 00-05), so a franken-php/ci
           # release no longer opens a bump in every consumer (owner decision,
           # 2026-11-07, replacing the rolling `8.5` tag of the same day).
-          docker run --rm -v "$PWD:/app:ro" -w /app registry.ole-hartwig.eu/devops/images/franken-php/ci:3.4.77-8.5@sha256:e8667b849507efbb5af8533f6fc092e8804c5f4712169056bd4562349edb4ccb composer audit --no-dev --format=plain
+          docker run --rm -v "$PWD:/app:ro" -w /app registry.ole-hartwig.eu/devops/images/franken-php/ci:3.4.78-8.5@sha256:75901d71ce09ee629c2ab00efb6a269ea8778da6ccc6d071649d0f840d873389 composer audit --no-dev --format=plain
         fi
     trivy-fs:
       # renovate: datasource=docker depName=registry.ole-hartwig.eu/devops/ci-mirrors/trivy
-      run: docker run --rm -v "$PWD:/scan:ro" registry.ole-hartwig.eu/devops/ci-mirrors/trivy:v0.74.0@sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969 fs --severity HIGH,CRITICAL --exit-code 1 /scan
+      run: docker run --rm -v "$PWD:/scan:ro" registry.ole-hartwig.eu/devops/ci-mirrors/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 fs --severity HIGH,CRITICAL --exit-code 1 /scan
       # opt-in via `LEFTHOOK_ALLOW_TRIVY=1 git push`
       skip:
         - run: test "${LEFTHOOK_ALLOW_TRIVY:-0}" != "1"
