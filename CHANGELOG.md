@@ -1,3 +1,9 @@
+## [0.2.139](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.138...v0.2.139) (2026-12-14)
+
+### :repeat: Chores
+
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.77-8.5
+
 ## [0.2.138](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.137...v0.2.138) (2026-12-13)
 
 ### :repeat: Chores
