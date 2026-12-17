@@ -1,3 +1,13 @@
+## [0.2.147](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.146...v0.2.147) (2026-12-17)
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao
+
+### :repeat: Chores
+
+* **deps:** refresh lock file (transitive deps, e.g. guzzle)
+
 ## [0.2.146](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.145...v0.2.146) (2026-12-16)
 
 ### :repeat: Chores
