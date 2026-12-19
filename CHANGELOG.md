@@ -1,3 +1,9 @@
+## [0.2.153](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.152...v0.2.153) (2026-12-19)
+
+### :repeat: Chores
+
+* **deps:** refresh lock file (transitive deps, e.g. guzzle)
+
 ## [0.2.152](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.151...v0.2.152) (2026-12-18)
 
 ### :repeat: Chores
