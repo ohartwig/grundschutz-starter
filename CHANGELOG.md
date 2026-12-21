@@ -1,3 +1,12 @@
+## [0.2.161](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.160...v0.2.161) (2026-12-21)
+
+### :repeat: Chores
+
+* **deps:** refresh lock file (transitive deps, e.g. guzzle)
+* **deps:** update ohartwig/grundschutz-worksheets digest to 66a016c
+* **deps:** update ohartwig/grundschutz-checks digest to fee59b9
+* **deps:** refresh lock file (transitive deps, e.g. guzzle)
+
 ## [0.2.160](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.159...v0.2.160) (2026-12-21)
 
 ### :repeat: Chores
