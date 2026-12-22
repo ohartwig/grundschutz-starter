@@ -1,3 +1,10 @@
+## [0.2.164](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.163...v0.2.164) (2026-12-22)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-worksheets digest to 19070c7
+* **deps:** update ohartwig/grundschutz-checks digest to 58fba1c
+
 ## [0.2.163](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.162...v0.2.163) (2026-12-22)
 
 ### :repeat: Chores
