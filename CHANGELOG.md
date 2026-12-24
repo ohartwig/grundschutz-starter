@@ -1,3 +1,9 @@
+## [0.2.171](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.170...v0.2.171) (2026-12-24)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-checks digest to e377fa8
+
 ## [0.2.170](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.169...v0.2.170) (2026-12-24)
 
 ### :memo: Documentation
