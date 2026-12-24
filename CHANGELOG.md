@@ -1,3 +1,13 @@
+## [0.2.170](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.169...v0.2.170) (2026-12-24)
+
+### :memo: Documentation
+
+* use a neutral reference in a comment
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-worksheets digest to c2171d4
+
 ## [0.2.169](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.168...v0.2.169) (2026-12-24)
 
 ### :repeat: Chores
