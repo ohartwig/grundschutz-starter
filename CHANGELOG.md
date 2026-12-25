@@ -1,3 +1,9 @@
+## [0.2.172](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.171...v0.2.172) (2026-12-25)
+
+### :repeat: Chores
+
+* **repo-templates:** sync
+
 ## [0.2.171](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.170...v0.2.171) (2026-12-24)
 
 ### :repeat: Chores
