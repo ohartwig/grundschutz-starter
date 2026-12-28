@@ -1,3 +1,9 @@
+## [0.2.182](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.181...v0.2.182) (2026-12-28)
+
+### :repeat: Chores
+
+* **deps:** update lefthook hook images
+
 ## [0.2.181](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.180...v0.2.181) (2026-12-27)
 
 ### :repeat: Chores
