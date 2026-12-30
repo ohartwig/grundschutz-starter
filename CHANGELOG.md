@@ -1,3 +1,9 @@
+## [0.2.189](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.188...v0.2.189) (2026-12-30)
+
+### :repeat: Chores
+
+* **deps:** update ohartwig/grundschutz-checks digest to e8adfec
+
 ## [0.2.188](https://github.com/ohartwig/grundschutz-starter/compare/v0.2.187...v0.2.188) (2026-12-30)
 
 ### :repeat: Chores
